@@ -1,0 +1,51 @@
+antecedents,consequents,support,confidence,lift,leverage,conviction
+"curd, fruit/vegetable juice",sausage,0.0003,0.5,8.2852,0.0003,1.8793
+"brown bread, frozen vegetables",canned beer,0.0003,0.3571,7.6124,0.0003,1.4826
+"canned beer, frozen vegetables",brown bread,0.0003,0.25,6.6443,0.0003,1.2832
+"other vegetables, soda, whole milk",pastry,0.0003,0.2941,5.6859,0.0003,1.3434
+"butter milk, yogurt",canned beer,0.0003,0.2632,5.6092,0.0003,1.2935
+"other vegetables, pastry, soda",whole milk,0.0003,0.8333,5.2768,0.0003,5.0525
+"curd, margarine",sausage,0.0003,0.3125,5.1782,0.0003,1.3668
+"other vegetables, pastry, whole milk",soda,0.0003,0.5,5.149,0.0003,1.8058
+"hygiene articles, whole milk",canned beer,0.0004,0.2308,4.9188,0.0003,1.239
+"butter milk, canned beer",yogurt,0.0003,0.4167,4.8518,0.0003,1.5671
+"coffee, sausage",pastry,0.0003,0.25,4.833,0.0003,1.2644
+"margarine, shopping bags",root vegetables,0.0003,0.3333,4.7912,0.0003,1.3956
+"brown bread, sausage",canned beer,0.0004,0.2222,4.7366,0.0003,1.2254
+"chewing gum, soda",yogurt,0.0004,0.4,4.6577,0.0003,1.5235
+"ice cream, pip fruit",rolls/buns,0.0003,0.5,4.5453,0.0003,1.78
+"canned beer, frozen vegetables",sausage,0.0003,0.25,4.1426,0.0003,1.2529
+"rolls/buns, whole milk, yogurt",sausage,0.0003,0.25,4.1426,0.0003,1.2529
+"coffee, pastry",sausage,0.0003,0.2381,3.9453,0.0002,1.2333
+"onions, yogurt",tropical fruit,0.0003,0.2632,3.8833,0.0002,1.2652
+"hard cheese, sausage",other vegetables,0.0003,0.4545,3.7227,0.0002,1.6095
+"rolls/buns, sausage, yogurt",whole milk,0.0003,0.5556,3.5179,0.0002,1.8947
+"citrus fruit, pork",yogurt,0.0004,0.3,3.4933,0.0003,1.3059
+"canned beer, hygiene articles",whole milk,0.0004,0.5455,3.4539,0.0003,1.8526
+"rolls/buns, sausage, whole milk",yogurt,0.0003,0.2941,3.4248,0.0002,1.295
+"sausage, waffles",other vegetables,0.0003,0.4167,3.4125,0.0002,1.505
+"curd, yogurt",sausage,0.0005,0.2059,3.4115,0.0003,1.1833
+"hard cheese, other vegetables",sausage,0.0003,0.2,3.3141,0.0002,1.1746
+"bottled beer, butter",sausage,0.0003,0.2,3.3141,0.0002,1.1746
+"other vegetables, soft cheese",yogurt,0.0003,0.2778,3.2345,0.0002,1.2657
+"onions, tropical fruit",yogurt,0.0003,0.2778,3.2345,0.0002,1.2657
+"pork, sausage",yogurt,0.0004,0.2609,3.0377,0.0003,1.2368
+"chewing gum, yogurt",soda,0.0004,0.2857,2.9423,0.0003,1.2641
+"pastry, soda, whole milk",other vegetables,0.0003,0.3571,2.925,0.0002,1.3656
+"bottled beer, hard cheese",whole milk,0.0003,0.4545,2.8783,0.0002,1.5438
+"citrus fruit, pork",other vegetables,0.0005,0.35,2.8665,0.0003,1.3506
+"pork, sausage",soda,0.0004,0.2609,2.6864,0.0003,1.2216
+"candy, rolls/buns",yogurt,0.0003,0.2273,2.6464,0.0002,1.183
+"bottled water, newspapers",yogurt,0.0004,0.2222,2.5876,0.0002,1.1753
+"butter, shopping bags",soda,0.0003,0.25,2.5745,0.0002,1.2039
+"candy, yogurt",rolls/buns,0.0003,0.2778,2.5251,0.0002,1.2323
+"margarine, sausage",yogurt,0.0004,0.2143,2.4952,0.0002,1.1634
+artif. sweetener,soda,0.0005,0.2414,2.4857,0.0003,1.1902
+"processed cheese, whole milk",rolls/buns,0.0004,0.2727,2.4792,0.0002,1.2237
+"pork, sausage",whole milk,0.0006,0.3913,2.4778,0.0004,1.3834
+"butter, frankfurter",soda,0.0003,0.2381,2.4519,0.0002,1.185
+"sausage, shopping bags",yogurt,0.0004,0.2069,2.4092,0.0002,1.1526
+"citrus fruit, curd",other vegetables,0.0003,0.2941,2.4088,0.0002,1.2437
+"rolls/buns, whipped/sour cream",yogurt,0.0006,0.2045,2.3818,0.0003,1.1492
+"beef, bottled beer",whole milk,0.0004,0.375,2.3746,0.0002,1.3473
+"coffee, frankfurter",soda,0.0003,0.2273,2.3405,0.0002,1.1685

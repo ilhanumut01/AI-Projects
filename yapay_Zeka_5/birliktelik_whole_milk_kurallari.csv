@@ -1,0 +1,14 @@
+antecedents,support,confidence,lift,count
+"house keeping products, other vegetables",0.0003,1.0,6.3322,4
+"pastry, rolls/buns, sausage",0.0002,1.0,6.3322,3
+"canned beer, tropical fruit, yogurt",0.0002,1.0,6.3322,3
+"canned beer, citrus fruit, yogurt",0.0002,1.0,6.3322,3
+"canned beer, hygiene articles, soda",0.0002,1.0,6.3322,3
+"citrus fruit, rolls/buns, whipped/sour cream",0.0002,1.0,6.3322,3
+"citrus fruit, other vegetables, tropical fruit",0.0002,1.0,6.3322,3
+"butter, processed cheese",0.0002,1.0,6.3322,3
+"flower (seeds), pork",0.0002,1.0,6.3322,3
+"house keeping products, margarine",0.0002,1.0,6.3322,3
+"canned vegetables, domestic eggs",0.0002,1.0,6.3322,3
+"other vegetables, pastry, soda",0.0003,0.8333,5.2768,5
+"pastry, processed cheese",0.0003,0.8,5.0658,4
