@@ -1,0 +1,11 @@
+En iyi ayar: {'lr': 0.0001, 'units': (256, 128), 'dropout': 0.3}
+
+              precision    recall  f1-score   support
+
+       COVID     0.9585    0.9467    0.9526       244
+      NORMAL     0.9405    0.8745    0.9063       271
+   PNEUMONIA     0.8527    0.9222    0.8861       270
+
+    accuracy                         0.9134       785
+   macro avg     0.9172    0.9145    0.9150       785
+weighted avg     0.9159    0.9134    0.9137       785
